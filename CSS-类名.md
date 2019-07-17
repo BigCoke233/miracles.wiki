@@ -237,5 +237,44 @@
   </tr>
 </table>
 
+# Search,Login,Mobile-menu
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.search/.login/.mobile-menu</td>
+    <td>搜索/登录/移动端导航的下拉面板</td>
+  </tr>
+  <tr>
+    <td>.search-close/.login-close/.mobile-menu-close</td>
+    <td>搜索/登录/移动端导航的关闭按钮</td>
+  </tr>
+  <tr>
+    <td>.search-form/.login-form</td>
+    <td>搜索/登录面板的表单（移动端导航没有表单）</td>
+  </tr>
+  <tr>
+    <td>.ready</td>
+    <td>搜索/登录/移动端导航未显示时拥有的 class</td>
+  </tr>
+  <tr>
+    <td>.mobile-menu-pagelist</td>
+    <td>移动端导航的页面列表</td>
+  </tr>
+  <tr>
+    <td>.mobile-menu-title</td>
+    <td>移动端导航的标题</td>
+  </tr>
+  <tr>
+    <td>.mobile-menu-footer</td>
+    <td>移动端导航底部的版权信息</td>
+  </tr>
+</table>
+
+# OtherButton
+> 一些按钮的 Class
+
 
 > 待补充
