@@ -275,6 +275,42 @@
 
 # OtherButton
 > 一些按钮的 Class
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.dark-button</td>
+    <td>切换夜间/白昼模式的按钮（悬浮）</td>
+  </tr>
+  <tr>
+    <td>.gotop-button</td>
+    <td>返回顶部按钮（悬浮）</td>
+  </tr>
+  <tr>
+    <td>.404-button</td>
+    <td>404 页面的按钮</td>
+  </tr>
+</table>
+
+# Footer
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.footer-info</td>
+    <td>页脚主体</td>
+  </tr>
+  <tr>
+    <td>.footer-dark</td>
+    <td>页脚在夜间模式下的 class（旧代码）</td>
+  </tr>
+</table>
+
+# Comment
 
 
 > 待补充
