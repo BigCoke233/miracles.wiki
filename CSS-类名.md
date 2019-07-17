@@ -162,5 +162,80 @@
   </tr>
 </table>
 
+## Tags
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.tags-list</td>
+    <td>归档页面中的标签云列表</td>
+  </tr>
+  <tr>
+    <td>.tags-item</td>
+    <td>.tags-list 中的 li 元素</td>
+  </tr>
+</table>
+
+## Archives
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.archive-list</td>
+    <td>归档页面中的文章列表</td>
+  </tr>
+  <tr>
+    <td>.archives-date</td>
+    <td>归档页面中文章项目中的日期</td>
+  </tr>
+</table>
+
+## Links
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.links-box</td>
+    <td>友情链接的容器</td>
+  </tr>
+  <tr>
+    <td>.links-item</td>
+    <td>友链项目</td>
+  </tr>
+  <tr>
+    <td>.links-title</td>
+    <td>友链的标题</td>
+  </tr>
+</table>
+
+
+## Archive
+> 注：同 Archives 不同，Archvies 是文章归档页面，而 Archive 是“搜索/分类/标签”等页面的统称，一下直接称为 Archive，具体可以参照 archive.php 文件。
+
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.archive-item</td>
+    <td>Archive 页面的文章项目</td>
+  </tr>
+  <tr>
+    <td>.archive-item-title</td>
+    <td>Archive 页面文章项目的标题</td>
+  </tr>
+  <tr>
+    <td>.archive-item-excerpt</td>
+    <td>Archive 页面文章项目的摘要文本</td>
+  </tr>
+</table>
+
 
 > 待补充
