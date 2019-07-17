@@ -76,4 +76,91 @@
   </tr>
 </table>
 
+
+## Post
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.post-list</td>
+    <td>文章列表</td>
+  </tr>
+  <tr>
+    <td>.post-item</td>
+    <td>文章列表中的文章卡片</td>
+  </tr>
+  <tr>
+    <td>.post-item-content</td>
+    <td>文章卡片内容，缩略图的另一边</td>
+  </tr>
+  <tr>
+    <td>post-link</td>
+    <td>包裹文章卡片的 a 标签</td>
+  </tr>
+  <tr>
+    <td>.post-banner-box</td>
+    <td>包裹文章缩略图及文章缩略图上 a 标签的 div</td>
+  </tr>
+  <tr>
+    <td>.post-banner</td>
+    <td>包裹文章缩略图 img 的 div</td>
+  </tr>
+  <tr>
+    <td>.post-title</td>
+    <td>文章卡片内的标题</td>
+  </tr>
+  <tr>
+    <td>.post-excerpt</td>
+    <td>文章卡片上的摘要文本</td>
+  </tr>
+  <tr>
+    <td>.post-excerpt-custom</td>
+    <td>文章卡片上的自定义的摘要文本（未来版本会添加，现在不可用）</td>
+  </tr>
+  <tr>
+    <td>.post-meta</td>
+    <td>文章卡片上文章的其他信息（发布时间、分类、评论数量）</td>
+  </tr>
+  <tr>
+    <td>.post-button-box</td>
+    <td>包裹文章卡片上阅读更多按钮的容器</td>
+  </tr>
+  <tr>
+    <td>.post-button</td>
+    <td>阅读更多按钮本身（a 标签）</td>
+  </tr>
+  <tr>
+    <td>(!) -ss 后缀</td>
+    <td>主题移动端和电脑端的文章卡片是分开的，移动端文章卡片的部分元素会被加上 -ss 后缀（Small Screen）<br>
+目前有 -ss 后缀的元素有：.post-item-content-ss、.post-banner-box-ss、.post-banner-ss</td>
+  </tr>
+  <tr>
+    <td>.post-pagenav</td>
+    <td>文章列表分页</td>
+  </tr>
+  <tr>
+    <td>.post-pagenav-left/right</td>
+    <td>文章列表分页中向左/右的按钮</td>
+  </tr>
+  <tr>
+    <td>.post-body</td>
+    <td>文章内页的主体部分</td>
+  </tr>
+  <tr>
+    <td>.post-content</td>
+    <td>文章内页正文输出</td>
+  </tr>
+  <tr>
+    <td>.post-footer</td>
+    <td>文章内页底部（输出文章标签等）</td>
+  </tr>
+  <tr>
+    <td>.post-tags</td>
+    <td>文章内页标签列表</td>
+  </tr>
+</table>
+
+
 > 待补充
