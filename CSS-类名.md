@@ -49,5 +49,31 @@
 </table>
 
 # Banner
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.index-banner</td>
+    <td>首页大图本身</td>
+  </tr>
+  <tr>
+    <td>.banner-content</td>
+    <td>首页大图内输出的文字</td>
+  </tr>
+  <tr>
+    <td>.dark-cover</td>
+    <td>首页图之上的暗色遮罩（Mask）</td>
+  </tr>
+  <tr>
+    <td>.banner-content h1</td>
+    <td>首页大图上的标题（title）</td>
+  </tr>
+  <tr>
+    <td>.banner-content p</td>
+    <td>首页大图标题下的文本（Descript）</td>
+  </tr>
+</table>
 
 > 待补充
