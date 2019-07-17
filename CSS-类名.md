@@ -311,6 +311,27 @@
 </table>
 
 # Comment
-
+<table>
+  <tr>
+    <th>类名</th>
+    <th>备注</th>
+  </tr>
+  <tr>
+    <td>.comment</td>
+    <td>评论区容器</td>
+  </tr>
+  <tr>
+    <td>.comment-title</td>
+    <td>评论区的标题（显示评论数）</td>
+  </tr>
+  <tr>
+    <td>.comment-list</td>
+    <td>评论列表</td>
+  </tr>
+  <tr>
+    <td>待补充</td>
+    <td>待补充</td>
+  </tr>
+</table>
 
 > 待补充
