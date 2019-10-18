@@ -1,3 +1,5 @@
+> Miracles 经过多次更新，CSS 类名不断增加和更改，此表不一定准确，也不完整
+
 这里列出 Miracles 主题所有的 CSS 类名，方便用户修改。
 
 # Body
@@ -63,9 +65,12 @@
     <td>首页大图内输出的文字</td>
   </tr>
   <tr>
-    <td>.dark-cover</td>
-    <td>首页图之上的暗色遮罩（Mask）</td>
+    <td><del>.dark-cover</del></td>
+    <td>已弃用</td>
   </tr>
+  <tr>
+    <td>.banner-mask</td>
+    <td>页图之上的暗色遮罩（Mask）</td>
   <tr>
     <td>.banner-content h1</td>
     <td>首页大图上的标题（title）</td>
