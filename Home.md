@@ -20,7 +20,7 @@
 
 # 联系
 你可以通过以下方式联系到我（发信请注明来意）
-- 电子邮箱：hi#guhub.cn / 1415757672#qq.com / eltrac233#gmail.com(不常用)
+- 电子邮箱：hi#guhub.cn&nbsp;/&nbsp;1415757672#qq.com&nbsp;/&nbsp;eltrac233#gmail.com(不常用)  
 _电子邮箱地址中 # 请自行转换为 @_
 - 扣扣号码：1415757672
 - 推特账号：Eltrac2
