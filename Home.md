@@ -1,5 +1,4 @@
 ![](https://github.com/BigCoke233/miracles/blob/master/wiki-banner.png?raw=true)
-> Born to see the Miracles. 生为奇迹
 
 欢迎来到 Miracles 主题的 WIKI 文档，请自行阅读后再使用主题。
 点击右侧`Pages`打开边栏，切换到其他页面，阅读文档主要内容。
