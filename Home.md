@@ -1,3 +1,5 @@
+> 注意！本 WIKI 将不会再更新，请查看[新版 WIKI](http://mira.guhub.cn/)
+
 ![](https://github.com/BigCoke233/miracles/blob/master/wiki-banner.png?raw=true)
 
 欢迎来到 Miracles 主题的 WIKI 文档，请自行阅读后再使用主题。
